@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task List</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <%- include('Navbar') %>
+
+
+        <div class="containner">
+            <h1>Task List</h1>
+            <form action="/multi-delete" method="post">
+                <button class="item-delete-selected">Delete Selected Task</button>
+                <ul class="task-list">
+                    <% result.map((item)=>{ %>
+                        <li class="task-item">
+                           
+                            <div class="title">
+                                <input type="checkbox" value="<%= item._id %>" name="selecttask">
+                                <%= item.title %>
+                            </div>
+
+                            <div class="description">
+                                <%= item.description %>
+                            </div>
+
+                            <div class="btn">
+                                <div class="item-delete">
+
+                                    <a href="/delete/<%= item._id %>">Delete</a>
+                                </div>
+                                <div class="item-update">
+
+                                    <a href="/update/<%= item._id %>">Update</a>
+                                </div>
+                            </div>
+
+
+                        </li>
+                        <% }) %>
+                </ul>
+            </form>
+        </div>
+
+</body>
+
+</html>

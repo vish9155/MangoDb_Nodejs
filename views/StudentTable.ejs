@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="5px">
+        <caption>Hello Students</caption>
+        <thead>
+            <th>Name</th>
+            <th>Roll</th>
+            <th>Course</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </thead>
+        <tbody>
+            <% result.map((item)=>{%>
+                <tr>
+                    <td>
+                        <%= item.name %>
+                    </td>
+                    <td>
+                        <%= item.roll %>
+                    </td>
+                    <td>
+                        <%= item.course %>
+                    </td>
+                    <td><a href="/student/update/<%=item._id %>">Edit</a></td>
+                    <td><a href="/student/delete/<%=item._id %>">Delete</a></td>
+                </tr>
+                <% })%>
+
+        </tbody>
+    </table>
+</body>
+
+</html>

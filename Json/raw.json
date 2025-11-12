@@ -1,0 +1,23 @@
+[
+    {
+        "name":"vishal",
+        "roll":"39c2023",
+        "course":"Mca"
+    },  {
+        "name":"kushal",
+        "roll":"40c2023",
+        "course":"Bca"
+    },  {
+        "name":"Raman",
+        "roll":"45c2023",
+        "course":"Mca"
+    },  {
+        "name":"raju",
+        "roll":"48c2023",
+        "course":"Mba"
+    },{
+        "name":"anjli",
+        "roll":"40c2024",
+        "course":"B-tech"
+    }
+]

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="/student/update/ui/<%= result._id %>" method="post">
+        <input type="text" value="<%= result.name %>" name="name" placeholder="Enter Name">
+        <br><br>
+        <input type="text" value="<%= result.roll %>" name="roll" placeholder="Enter Roll">
+        <br><br>
+        <input type="text" value="<%= result.course %>" name="course" placeholder="Enter Course">
+        <br><br>
+        <button>Update Student</button>
+    </form>
+</body>
+
+</html>
